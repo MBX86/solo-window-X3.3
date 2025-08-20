@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(270deg, #a1ffce, #faffd1);
+  background-size: 400% 400%;
+  animation: moveBg 10s infinite;
+}
+
+@keyframes moveBg {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+#hud {
+  display: flex;
+  padding: 20px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+}
+
+#hud img {
+  width: 100px;
+  margin-right: 20px;
+}
+
+#menu-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 24px;
+}
+
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100%;
+  background: #222;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.hidden { display: none; }
